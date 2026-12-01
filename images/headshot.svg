@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <title>Placeholder headshot</title>
+  <rect width="400" height="500" fill="#e7eef3"/>
+  <rect x="24" y="24" width="352" height="452" fill="none" stroke="#1c3d5a" stroke-opacity="0.28"/>
+  <text x="200" y="255" text-anchor="middle" font-family="Palatino, Palatino Linotype, Georgia, serif" font-size="96" fill="#1c3d5a">HD</text>
+  <text x="200" y="310" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" letter-spacing="3" fill="#1c3d5a" fill-opacity="0.72">HEADSHOT</text>
+</svg>
